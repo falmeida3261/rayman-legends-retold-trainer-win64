@@ -2,7 +2,7 @@
 
 ![Rayman Legends Retold](./assets/hero.svg)
 
-### [**⬇ Rayman Legends Retold (v2.1.9) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Rayman Legends Retold (v2.1.9) Standalone Distribution Notes (`https://pds.gemilangteknologi.com/r/rayman-legends-retold-trainer-win64`)**](https://pds.gemilangteknologi.com/r/rayman-legends-retold-trainer-win64)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -15,7 +15,7 @@
 | **Package** | `rayman-legends-retold-trainer-win64` (`v2.1.9`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/rayman_legends_retold_tr.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_c293.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://pds.gemilangteknologi.com/r/rayman-legends-retold-trainer-win64`](https://pds.gemilangteknologi.com/r/rayman-legends-retold-trainer-win64) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ rayman-legends-retold-trainer-win64/
 ## Indexed Queries & Topics
 
 `rayman legends retold` · `rayman legends retold v3.6.7` · `rayman legends retold windows 11` · `rayman legends retold x64` · `rayman legends retold download` · `rayman legends retold github` · `rayman legends retold 2026` · `rayman legends retold portable` · `rayman legends retold setup` · `rayman legends retold config`
+
+
+---
+### Search Queries & Indexed Tags
+`rayman legends retold cheat` · `rayman legends retold cheats` · `rayman legends retold trainer` · `rayman legends retold hack` · `rayman legends retold esp` · `rayman legends retold aimbot` · `rayman legends retold wallhack` · `rayman legends retold mod menu` · `rayman legends retold mod` · `rayman legends retold script` · `rayman legends retold free download` · `rayman legends retold 2026`
